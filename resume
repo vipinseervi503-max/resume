@@ -1,0 +1,5 @@
+# First, let's prepare your code for deployment
+cd /app
+git init
+git add .
+git commit -m "Initial portfolio website"
